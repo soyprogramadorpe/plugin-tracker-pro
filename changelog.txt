@@ -1,0 +1,50 @@
+PLUGIN TRACKER DASHBOARD PRO - CHANGELOG
+
+======================================
+v3.4.0 - 2026-02-18
+======================================
+
+🚀 NUEVA FUNCIONALIDAD: Soporte Multisite
+- En WordPress Multisite, el dashboard ahora aparece en Network Admin en lugar de en cada sitio individual.
+- Esto tiene sentido lógico porque en multisite los plugins se actualizan desde Network Admin, no desde los sitios.
+
+✅ MEJORAS
+- Multisite Detection: El plugin detecta automáticamente si está en multisite o single site y se ajusta automáticamente sin necesidad de configuración.
+- Network-Level Tracking: Tracking a nivel de red (un solo historial para toda la instalación).
+- Network-Activated Plugins: El API ahora detecta plugins activados a nivel de red en multisite.
+- Settings Storage: Multisite usa site_option; Single site usa option.
+- Permissions: Multisite requiere manage_network_options; Single site requiere manage_options.
+- File Storage: Distinción de rutas de guardado de JSON en wp-uploads.
+
+🐛 CORRECCIONES
+- CSV Export: Ahora incluye WordPress Core y Themes (antes solo plugins). Versiones no se repiten: celdas vacías cuando no hay cambios en esa fecha.
+- Date Filtering: Corregido bug de comparación de fechas en CSV export. Extrae correctamente la fecha del datetime MySQL.
+
+📝 DOCUMENTACIÓN
+- Ajustes organizativos y documentales integrados enfocados en Multisite, referenciando las implicaciones que tenía y el código eliminado que figuraba en MULTISITE-SETUP.md y TROUBLESHOOTING-SSH.md.
+- prd-api-snippet.php: Header actualizado enfatizando su uso a través de functions.php.
+
+🔧 CAMBIOS TÉCNICOS
+- Archivos modificados en su lógica para aceptar Network API: plugin-tracker.php, tracker-utils.php, tracker-settings.php, tracker-api.php, tracker-export.php y prd-api-snippet.php.
+- Nuevas Funciones Globales: pt_get_option y pt_update_option.
+
+⚠️ BREAKING CHANGES
+Para usuarios de Multisite: El dashboard YA NO aparece en sitios individuales. Ahora está en Network Admin → Plugin Tracker. Los historiales / configuraciones antiguas de sitios se pierden al unificarse la red.
+
+======================================
+v3.3.0 - 2026-02-17
+======================================
+
+✅ NUEVAS FUNCIONALIDADES
+- CSV Export con Date Range: Filtro por rango de fechas en formato profesional.
+- Cambios de Nomenclatura: PRD → Production. STG → Staging.
+- Bug Fixes preventivos de JSON encoding.
+
+======================================
+v3.2.0 - 2026-01-15
+======================================
+
+✅ CARACTERÍSTICAS INICIALES
+- REST API Compare (Bearer Token).
+- Registro histórico para Plugins, Core y Themes en JSON Local.
+- Vistas divididas por estados activo/inactivo con contadores mejorados de UX.

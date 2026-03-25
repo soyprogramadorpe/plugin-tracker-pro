@@ -1,0 +1,115 @@
+.widefat th, .widefat td { vertical-align: middle !important; }
+#ptModal table { width: 100%; margin-top: 10px; }
+#ptModal h2 { margin-top: 0; }
+
+/* ---- Plugin Tracker v3.2.0 ---- */
+
+/* Tab bar */
+.pt-tab-bar {
+    display: flex;
+    gap: 0;
+    margin-bottom: 0;
+    border-bottom: 1px solid #c3c4c7;
+    margin-top: 8px;
+}
+.pt-tab {
+    padding: 6px 16px;
+    background: #f0f0f1;
+    border: 1px solid #c3c4c7;
+    border-bottom: none;
+    border-radius: 4px 4px 0 0;
+    cursor: pointer;
+    font-size: 13px;
+    margin-right: 3px;
+    margin-bottom: -1px;
+    line-height: 1.5;
+}
+.pt-tab:hover { background: #dcdcde; }
+.pt-tab.pt-tab-active {
+    background: #fff;
+    border-bottom-color: #fff;
+    font-weight: 600;
+    color: #1d2327;
+}
+.pt-tab-count {
+    display: inline-block;
+    background: #2271b1;
+    color: #fff;
+    border-radius: 10px;
+    padding: 1px 7px;
+    font-size: 11px;
+    margin-left: 4px;
+    vertical-align: middle;
+}
+.pt-tab.pt-tab-active .pt-tab-count { background: #1d2327; }
+
+/* Plugin status indicators */
+.pt-status-active   { color: #46b450; font-weight: 600; }
+.pt-status-inactive { color: #999;    font-weight: 400; }
+
+/* Compare with Production section */
+.pt-compare-section {
+    margin: 24px 0;
+    padding: 16px 20px;
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+}
+.pt-compare-section h2 { margin-top: 0; }
+.pt-compare-results-wrap { margin-top: 16px; }
+.pt-diff-section { margin-bottom: 24px; }
+.pt-diff-section h3 {
+    border-bottom: 1px solid #c3c4c7;
+    padding-bottom: 6px;
+}
+.pt-diff-table { margin-top: 8px; }
+.pt-diff-none { color: #646970; font-style: italic; }
+.pt-diff-perfect {
+    background: #edfaef;
+    border-left: 4px solid #46b450;
+    padding: 10px 14px;
+    margin-bottom: 16px;
+}
+
+/* Export section */
+.pt-export-section input[type="date"] {
+    height: 32px;
+    padding: 4px 8px;
+    border: 1px solid #8c8f94;
+    border-radius: 4px;
+}
+.pt-export-section input[type="date"]:focus {
+    border-color: #2271b1;
+    outline: none;
+    box-shadow: 0 0 0 1px #2271b1;
+}
+
+/* Status badges for comparison results */
+.pt-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.pt-badge-active   { background: #edfaef; color: #1e7e34; }
+.pt-badge-inactive { background: #f6f7f7; color: #646970; }
+
+/* Settings page notice */
+.pt-settings-notice {
+    background: #fff8e5;
+    border-left: 4px solid #dba617;
+    padding: 10px 14px;
+    margin-bottom: 20px;
+}
+
+/* Password field protection - ensure dots are always visible */
+input[name="pt_ssh_settings[password_plain]"]::placeholder {
+    letter-spacing: 2px;
+    font-size: 16px;
+}
+
+/* Change password button styling */
+#pt-change-pass-btn {
+    margin-left: 8px;
+}
